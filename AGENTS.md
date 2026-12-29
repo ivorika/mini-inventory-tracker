@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Inventory architecture
+
+- Inventory persistence lives in the Lovable Cloud `public.inventory_items` table; keep all item reads and writes in `src/lib/inventory.ts` so quantity and status stay synchronized.
